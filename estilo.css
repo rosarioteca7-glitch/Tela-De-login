@@ -1,0 +1,116 @@
+body{
+    background-image: url(imagens/netflix.jpeg);
+    background-position: center ;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+
+    color: #fff;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.title{
+    color: #e50914;
+    text-transform: uppercase;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+    
+}
+.login{
+  
+     gap: 15px;
+    display: flex;
+    justify-content: center;
+    
+    flex-direction: column;
+    
+    height: 500px;
+    width: 400px;
+    background-color:  rgba(0, 0, 0, 0.8);
+    border-radius: 4px;
+}
+.titlo{
+   margin-left: 45px;
+   
+}
+.itens{
+     gap: 15px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.emailTel , .nome{
+    background-color: #4b4646;
+    border: none;
+    height: 40px;
+    width: 300px;
+    border-radius: 4px;
+    
+    
+}
+
+input:focus-visible{
+    outline: none;
+}
+
+button{
+    color: #fff;
+    border: none;
+    height: 40px;
+    width: 304px;
+    border-radius: 4px;
+   font-size: 15px;
+  background-color: #e50914;
+
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+
+.checkboxdiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #4b4646;
+}
+.div1{
+    
+    display: flex;
+    gap: 40px;
+    
+}
+.checkbox{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+    font-size: 14px;
+    color: #4b4646;
+}
+a{
+    color: #4b4646;
+    text-decoration: none;
+    color: #fff;
+    font-size: 14px;
+}
+p{
+    color: #4b4646;
+}
+.saibamais{
+    color: blue;
+}
+.facebookdiv{
+    color: #4b4646;
+     display: flex;
+    
+    
+}
+
